@@ -161,18 +161,28 @@
 
   function normaliser(s) {
     return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-            .toLowerCase().replace(/['’]/g, "")
-            .replace(/\s+/g, "-").replace(/[^a-z0-9-]/g, "");
+            .toLowerCase()
+            .replace(/['’]/g, "")
+            .replace(/œ/g, "oe").replace(/æ/g, "ae")
+            .replace(/\s+/g, "-")
+            .replace(/[^a-z0-9-]/g, "")
+            .replace(/-+/g, "-")
+            .replace(/^-+|-+$/g, "");
   }
+
+  // alias sans tirets : « personnelmorale » ou « personne morale » trouvent « personne-morale »
+  const ALIAS = {};
+  for (const k in DICO) { ALIAS[k.replace(/-/g, "")] = k; }
 
   function chercher(mot) {
     const zone = document.getElementById("fiche");
     const cle = normaliser(mot);
     if (!cle) { zone.style.display = "none"; return; }
-    const entree = DICO[cle];
+    let slug = cle, entree = DICO[cle];
+    if (!entree && ALIAS[cle]) { slug = ALIAS[cle]; entree = DICO[slug]; }
     if (entree) {
       zone.innerHTML = "<h2>" + entree.mot + "</h2><p>" + entree.def + "</p>" +
-        '<p><a href="mots/' + cle + '.html">→ La fiche de ce mot</a></p>';
+        '<p><a href="mots/' + slug + '.html">→ La fiche de ce mot</a></p>';
     } else {
       zone.innerHTML = '<p class="pas-trouve">Pas encore de définition pour ce mot ici. Essayez une autre orthographe.</p>' +
         '<p><a href="mailto:editions@les3principes.eu?subject=' + encodeURIComponent("[des-mots] " + mot) + '">→ Demander ce mot par courriel</a></p>';
