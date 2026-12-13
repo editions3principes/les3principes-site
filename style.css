@@ -129,7 +129,8 @@ section.hero {
   padding-top: 1rem;
 }
 
-blockquote {
+blockqu
+ote {
   font-size: 1.8rem;
   font-style: italic;
   border-left: 2px solid #b8b0a2;
@@ -167,6 +168,63 @@ footer {
   font-size: 1.3em;
   color: #666;
   font-style: italic;
+}
+
+.annonce {
+  text-align: center;
+  border: 1px solid #d4cec4;
+  padding: 1.2rem 1.5rem;
+  margin: 0 0 2.5rem 0;
+}
+
+.annonce p {
+  margin: 0.3rem 0;
+}
+
+.recherche-form {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin: 2rem 0 1.5rem 0;
+}
+
+.recherche-form input[type="text"] {
+  flex: 1;
+  min-width: 220px;
+  font: inherit;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #b8b0a2;
+  border-radius: 2px;
+  background: #fff;
+}
+
+.recherche-form button {
+  font: inherit;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid #b8b0a2;
+  background: #efe9dd;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.fiche {
+  border: 1px solid #d4cec4;
+  padding: 1.2rem 1.5rem;
+  margin: 0 0 1.5rem 0;
+}
+
+.fiche h2 {
+  margin-top: 0;
+}
+
+.pas-trouve,
+.note-mots {
+  color: #666;
+  font-style: italic;
+}
+
+.note-mots {
+  font-size: 0.95em;
 }
 
 @media (max-width: 900px) {
@@ -243,6 +301,20 @@ footer {
   .quatrieme-couverture blockquote {
     font-size: 1rem;
     line-height: 1.3;
+  }
+
+  .annonce {
+    padding: 0.7rem 0.8rem;
+    margin: 0 0 1.2rem 0;
+  }
+
+  .recherche-form {
+    flex-direction: column;
+  }
+
+  .recherche-form input[type="text"],
+  .recherche-form button {
+    width: 100%;
   }
 
   .section-break {

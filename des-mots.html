@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="canonical" href="https://les3principes.eu/des-mots.html" />
+  <title>Des mots, à la demande — Les Trois Principes | Éditions des Trois Principes</title>
+  <meta name="description" content="Un mot, une définition, rien d'autre : les mots du livre Les Trois Principes et du livret Le Troisième Principe, donnés à la demande." />
+  <meta property="og:title" content="Des mots, à la demande — Les Trois Principes" />
+  <meta property="og:description" content="Vous rencontrez un mot qui vous arrête ? Vous ne recevrez que sa définition, rien d'autre." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://les3principes.eu/des-mots.html" />
+  <meta property="og:image" content="https://les3principes.eu/Images/couverture-livre.png" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Éditions des Trois Principes",
+    "url": "https://les3principes.eu/",
+    "description": "Les Éditions des Trois Principes publient des ouvrages et des ressources consacrés au discernement des relations humaines à la lumière de la Liberté, de l'Amour et du Pardon.",
+    "sameAs": [
+      "https://www.youtube.com/@EditionsDesTroisPrincipes"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- des-mots.html -->
+  <header>
+    <nav>
+      <div>Éditions des Trois Principes</div>
+      <div class="links">
+        <a href="index.html">Accueil</a>
+        <a href="videos.html">Découvrir</a>
+        <a href="les-trois-principes.html">Les Trois Principes</a>
+        <a href="le-livre.html">Le Livre</a>
+        <a href="notre-demarche.html">Notre démarche</a>
+        <a href="auteur.html">L'Auteur</a>
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+    <h1>Des mots, à la demande</h1>
+
+    <p>
+      Vous rencontrez un mot qui vous arrête ? Entrez-le ci-dessous :
+      vous ne recevrez que sa définition, rien d'autre.
+    </p>
+
+    <p>
+      Le livre fait découvrir ; cette page répond aux questions
+      au moment où elles surgissent, pendant la lecture du livre et du livret.
+    </p>
+
+    <form class="recherche-form" id="form-recherche">
+      <input type="text" id="mot" name="mot" placeholder="Entrez un mot" autocomplete="off" />
+      <button type="submit">Chercher</button>
+    </form>
+
+    <div class="fiche" id="fiche" style="display:none"></div>
+
+    <p class="note-mots">
+      Aucune liste n'est affichée ici : chaque mot n'apparaît que lorsque vous le demandez.
+    </p>
+
+    <div class="section-break">• • •</div>
+
+    <section class="next-step">
+      <p>
+        <a href="le-livre.html">→ Découvrir le livre</a>
+      </p>
+      <p>
+        <a href="les-trois-principes.html">→ Revenir aux Trois Principes</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Éditions des Trois Principes</p>
+    <p>
+      <a href="mentions-legales.html">Mentions légales</a>
+      <a href="https://www.youtube.com/@EditionsDesTroisPrincipes" target="_blank" rel="noopener">Chaîne YouTube</a>
+    </p>
+  </footer>
+
+  <script>
+  const DICO = {
+  "alterite": {
+    "mot": "Altérité",
+    "def": "Le caractère de ce qui est autre, différent de soi."
+  },
+  "cheminement": {
+    "mot": "Cheminement",
+    "def": "Progression lente, étape par étape."
+  },
+  "communion": {
+    "mot": "Communion",
+    "def": "Union profonde et partagée entre des personnes."
+  },
+  "diagnostic": {
+    "mot": "Diagnostic",
+    "def": "Compréhension de ce que révèle réellement un symptôme."
+  },
+  "discernement": {
+    "mot": "Discernement",
+    "def": "Capacité de bien voir, de bien juger, de distinguer les choses."
+  },
+  "fusion": {
+    "mot": "Fusion",
+    "def": "Mélange complet de deux choses au point qu'elles n'en font plus qu'une."
+  },
+  "hermeneutique": {
+    "mot": "Herméneutique",
+    "def": "Qui concerne la manière dont un texte, un récit ou une réalité est interprété et compris."
+  },
+  "medicament": {
+    "mot": "Médicament",
+    "def": "Ce qui est introduit pour agir sur un mal."
+  },
+  "norme": {
+    "mot": "Norme",
+    "def": "Règle qui indique ce qui est attendu, permis ou valorisé dans un groupe."
+  },
+  "ontologique": {
+    "mot": "Ontologique",
+    "def": "Qui concerne l'être même d'une réalité, et non seulement la manière dont elle est perçue ou décrite."
+  },
+  "paradoxe": {
+    "mot": "Paradoxe",
+    "def": "Idée contraire à l'opinion commune, qui semble se contredire tout en pouvant être vraie."
+  },
+  "personne-morale": {
+    "mot": "Personne morale",
+    "def": "Un groupe de personnes (association, entreprise, institution) que la loi considère comme une personne."
+  },
+  "reconciliation": {
+    "mot": "Réconciliation",
+    "def": "Retour à l'entente entre des personnes brouillées."
+  },
+  "restauration": {
+    "mot": "Restauration",
+    "def": "Action de remettre en bon état, de réparer."
+  },
+  "souverainete": {
+    "mot": "Souveraineté",
+    "def": "Pouvoir de décider par soi-même."
+  },
+  "symptome": {
+    "mot": "Symptôme",
+    "def": "Signe visible d'un état ou d'un fonctionnement."
+  },
+  "vocation": {
+    "mot": "Vocation",
+    "def": "Ce vers quoi une personne, ou une chose, est appelée."
+  }
+  };
+
+  function normaliser(s) {
+    return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+            .toLowerCase().replace(/['’]/g, "")
+            .replace(/\s+/g, "-").replace(/[^a-z0-9-]/g, "");
+  }
+
+  function chercher(mot) {
+    const zone = document.getElementById("fiche");
+    const cle = normaliser(mot);
+    if (!cle) { zone.style.display = "none"; return; }
+    const entree = DICO[cle];
+    if (entree) {
+      zone.innerHTML = "<h2>" + entree.mot + "</h2><p>" + entree.def + "</p>" +
+        '<p><a href="mots/' + cle + '.html">→ La fiche de ce mot</a></p>';
+    } else {
+      zone.innerHTML = '<p class="pas-trouve">Pas encore de définition pour ce mot ici. Essayez une autre orthographe.</p>' +
+        '<p><a href="mailto:editions@les3principes.eu?subject=' + encodeURIComponent("[des-mots] " + mot) + '">→ Demander ce mot par courriel</a></p>';
+    }
+    zone.style.display = "block";
+  }
+
+  document.getElementById("form-recherche").addEventListener("submit", function (e) {
+    e.preventDefault();
+    chercher(document.getElementById("mot").value);
+  });
+
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("mot")) {
+    document.getElementById("mot").value = params.get("mot");
+    chercher(params.get("mot"));
+  }
+  </script>
+</body>
+</html>
