@@ -44,11 +44,12 @@
 
 
   <main>
-    <h1>Des mots, à la demande</h1>
+    
+<h1>Des mots, à la demande</h1>
 
     <p>
       Vous rencontrez un mot qui vous arrête ? Entrez-le ci-dessous :
-      vous ne recevrez que sa définition, rien d'autre.
+      vous ne recevrez que ses définitions, rien d'autre.
     </p>
 
     <p>
@@ -64,7 +65,7 @@
     <div class="fiche" id="fiche" style="display:none"></div>
 
     <p class="note-mots">
-      Aucune liste n'est affichée ici : chaque mot n'apparaît que lorsque vous le demandez.
+      Aucune liste de mots n'est affichée ici : un mot n'apparaît que lorsque vous le demandez, avec ses définitions.
     </p>
 
     <div class="section-break">• • •</div>
@@ -91,71 +92,147 @@
   const DICO = {
   "alterite": {
     "mot": "Altérité",
-    "def": "Le caractère de ce qui est autre, différent de soi."
+    "def": "Le caractère de ce qui est autre, différent de soi.",
+    "regards": [
+      { "profil": "du philosophe", "texte": "Voir l'autre comme un autre, ni comme un obstacle ni comme un double de soi." },
+      { "profil": "de l'anthropologue", "texte": "Reconnaître que l'autre habite le monde avec ses propres coutumes et ses propres mots." }
+    ]
   },
   "cheminement": {
     "mot": "Cheminement",
-    "def": "Progression lente, étape par étape."
+    "def": "Progression lente, étape par étape.",
+    "regards": [
+      { "profil": "d'un parent", "texte": "Avancer avec quelqu'un sans le tirer, en respectant son pas." },
+      { "profil": "de l'historien", "texte": "Comprendre qu'une histoire avance par moments, et que chaque moment a son sens." }
+    ]
   },
   "communion": {
     "mot": "Communion",
-    "def": "Union profonde et partagée entre des personnes."
+    "def": "Union profonde et partagée entre des personnes.",
+    "regards": [
+      { "profil": "du couple", "texte": "Être vraiment ensemble, au-delà des mots." },
+      { "profil": "du médiateur", "texte": "Se retrouver du même côté après avoir été face à face." }
+    ]
   },
   "diagnostic": {
     "mot": "Diagnostic",
-    "def": "Compréhension de ce que révèle réellement un symptôme."
+    "def": "Compréhension de ce que révèle réellement un symptôme.",
+    "regards": [
+      { "profil": "du scientifique", "texte": "Ne pas confondre le signe visible avec la cause." },
+      { "profil": "de l'ingénieur", "texte": "Repérer ce qui, dans un système, produit le défaut." }
+    ]
   },
   "discernement": {
     "mot": "Discernement",
-    "def": "Capacité de bien voir, de bien juger, de distinguer les choses."
+    "def": "Capacité de bien voir, de bien juger, de distinguer les choses.",
+    "regards": [
+      { "profil": "du scientifique", "texte": "Observer assez longtemps pour ne pas prendre l'apparence pour la réalité." },
+      { "profil": "d'un responsable", "texte": "Décider après avoir séparé les faits des impressions." }
+    ]
+  },
+  "discerner": {
+    "mot": "Discerner",
+    "def": "Distinguer nettement, séparer ce qui est confondu.",
+    "regards": [
+      { "profil": "du philosophe", "texte": "Distinguer ce qui est réel de ce qui ne l'est que dans l'opinion." },
+      { "profil": "de l'ingénieur", "texte": "Voir ce qui tient et ce qui ne tient pas." }
+    ]
   },
   "fusion": {
     "mot": "Fusion",
-    "def": "Mélange complet de deux choses au point qu'elles n'en font plus qu'une."
+    "def": "Mélange complet de deux choses au point qu'elles n'en font plus qu'une.",
+    "regards": [
+      { "profil": "du philosophe", "texte": "Perdre la limite qui fait qu'on reste deux." },
+      { "profil": "de l'enfant", "texte": "Tout mélanger au point de ne plus savoir qui est qui." }
+    ]
   },
   "hermeneutique": {
     "mot": "Herméneutique",
-    "def": "Qui concerne la manière dont un texte, un récit ou une réalité est interprété et compris."
+    "def": "Qui concerne la manière dont un texte, un récit ou une réalité est interprété et compris.",
+    "regards": [
+      { "profil": "de l'historien", "texte": "Lire un texte avec son époque, pas seulement avec la nôtre." },
+      { "profil": "du philosophe", "texte": "Comprendre un texte, c'est entendre les questions auxquelles il répond." }
+    ]
   },
   "medicament": {
     "mot": "Médicament",
-    "def": "Ce qui est introduit pour agir sur un mal."
+    "def": "Ce qui est introduit pour agir sur un mal.",
+    "regards": [
+      { "profil": "du scientifique", "texte": "Une substance introduite parce qu'on sait ce qu'elle fait." },
+      { "profil": "d'un parent", "texte": "Ce qu'on donne pour agir sur un mal, après avoir regardé." }
+    ]
   },
   "norme": {
     "mot": "Norme",
-    "def": "Règle qui indique ce qui est attendu, permis ou valorisé dans un groupe."
+    "def": "Règle qui indique ce qui est attendu, permis ou valorisé dans un groupe.",
+    "regards": [
+      { "profil": "de l'anthropologue", "texte": "Ce qu'un groupe attend, permet ou valorise, sans toujours le dire." },
+      { "profil": "d'un responsable", "texte": "La règle du jeu, écrite ou non." }
+    ]
   },
   "ontologique": {
     "mot": "Ontologique",
-    "def": "Qui concerne l'être même d'une réalité, et non seulement la manière dont elle est perçue ou décrite."
+    "def": "Qui concerne l'être même d'une réalité, et non seulement la manière dont elle est perçue ou décrite.",
+    "regards": [
+      { "profil": "du philosophe", "texte": "Ce qu'est la chose en elle-même, indépendamment de l'idée qu'on s'en fait." },
+      { "profil": "du scientifique", "texte": "Ce qui existe réellement, et pas seulement ce qu'on en mesure." }
+    ]
   },
   "paradoxe": {
     "mot": "Paradoxe",
-    "def": "Idée contraire à l'opinion commune, qui semble se contredire tout en pouvant être vraie."
+    "def": "Idée contraire à l'opinion commune, qui semble se contredire tout en pouvant être vraie.",
+    "regards": [
+      { "profil": "du philosophe", "texte": "Ce qui dérange l'opinion commune et pourtant tient debout." },
+      { "profil": "de l'historien", "texte": "Ce qui surprenait les contemporains et que le temps a éclairé." }
+    ]
   },
   "personne-morale": {
     "mot": "Personne morale",
-    "def": "Un groupe de personnes (association, entreprise, institution) que la loi considère comme une personne."
+    "def": "Un groupe de personnes (association, entreprise, institution) que la loi considère comme une personne.",
+    "regards": [
+      { "profil": "d'un responsable", "texte": "Une organisation qui répond de ses actes comme une personne." },
+      { "profil": "de l'historien", "texte": "Une collectivité que le droit traite comme un sujet." }
+    ]
   },
   "reconciliation": {
     "mot": "Réconciliation",
-    "def": "Retour à l'entente entre des personnes brouillées."
+    "def": "Retour à l'entente entre des personnes brouillées.",
+    "regards": [
+      { "profil": "du médiateur", "texte": "Retrouver l'entente entre deux personnes brouillées, chacune entendue." },
+      { "profil": "du couple", "texte": "Se reparler après s'être blessés." }
+    ]
   },
   "restauration": {
     "mot": "Restauration",
-    "def": "Action de remettre en bon état, de réparer."
+    "def": "Action de remettre en bon état, de réparer.",
+    "regards": [
+      { "profil": "de l'ingénieur", "texte": "Remettre en état ce qui a été abîmé." },
+      { "profil": "d'un parent", "texte": "Réparer ce qui peut l'être, avec patience." }
+    ]
   },
   "souverainete": {
     "mot": "Souveraineté",
-    "def": "Pouvoir de décider par soi-même."
+    "def": "Pouvoir de décider par soi-même.",
+    "regards": [
+      { "profil": "du philosophe", "texte": "N'obéir dans ses choix qu'à soi-même." },
+      { "profil": "d'un responsable", "texte": "Décider par soi-même, et en répondre." }
+    ]
   },
   "symptome": {
     "mot": "Symptôme",
-    "def": "Signe visible d'un état ou d'un fonctionnement."
+    "def": "Signe visible d'un état ou d'un fonctionnement.",
+    "regards": [
+      { "profil": "du scientifique", "texte": "Ce qu'on observe et qui renvoie à autre chose." },
+      { "profil": "de l'ingénieur", "texte": "Le voyant qui s'allume quand un système ne va pas bien." }
+    ]
   },
   "vocation": {
     "mot": "Vocation",
-    "def": "Ce vers quoi une personne, ou une chose, est appelée."
+    "def": "Ce vers quoi une personne, ou une chose, est appelée.",
+    "regards": [
+      { "profil": "de l'historien", "texte": "Ce pour quoi une chose a été faite, à l'origine." },
+      { "profil": "d'un parent", "texte": "Ce vers quoi l'on est appelé, et qu'on découvre en avançant." }
+    ]
   }
   };
 
@@ -181,8 +258,16 @@
     let slug = cle, entree = DICO[cle];
     if (!entree && ALIAS[cle]) { slug = ALIAS[cle]; entree = DICO[slug]; }
     if (entree) {
-      zone.innerHTML = "<h2>" + entree.mot + "</h2><p>" + entree.def + "</p>" +
-        '<p><a href="mots/' + slug + '.html">→ La fiche de ce mot</a></p>';
+      let html = "<h2>" + entree.mot + "</h2><p>" + entree.def + "</p>";
+      if (entree.regards) {
+        html += '<div class="regards">';
+        for (const r of entree.regards) {
+          html += '<p class="regard"><span class="qui">dans le vocabulaire ' + r.profil + "</span> : " + r.texte + "</p>";
+        }
+        html += "</div>";
+      }
+      html += '<p><a href="mots/' + slug + '.html">→ La fiche de ce mot</a></p>';
+      zone.innerHTML = html;
     } else {
       zone.innerHTML = '<p class="pas-trouve">Pas encore de définition pour ce mot ici. Essayez une autre orthographe.</p>' +
         '<p><a href="mailto:editions@les3principes.eu?subject=' + encodeURIComponent("[des-mots] " + mot) + '">→ Demander ce mot par courriel</a></p>';

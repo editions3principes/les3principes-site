@@ -130,6 +130,7 @@ section.hero {
 }
 
 blockqu
+
 ote {
   font-size: 1.8rem;
   font-style: italic;
@@ -265,7 +266,8 @@ footer {
   }
   
   main,
-  section.hero {
+  secti
+on.hero {
     padding: 0.8rem 5%;
   }
 
@@ -329,4 +331,20 @@ footer {
     margin-top: 2rem;
   }
 
+}
+
+.regards {
+  margin: 0.8rem 0 0 0;
+  border-top: 1px solid #d4cec4;
+  padding-top: 0.8rem;
+}
+
+.regard {
+  margin: 0.4rem 0;
+  font-size: 0.95em;
+}
+
+.regard .qui {
+  color: #666;
+  font-style: italic;
 }
